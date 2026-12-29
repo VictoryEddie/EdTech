@@ -288,7 +288,7 @@ if (contactForm) {
     const triggerMailtoFallback = () => {
       const subject = encodeURIComponent(`Project Inquiry: ${name} (${serviceName})`);
       const body = encodeURIComponent(
-        `Hi EdTech,\n\nName: ${name}\nEmail: ${email}\nService: ${serviceName}\nBudget: ${budgetName}\n\nProject Overview:\n${rawMessage}`
+        `Hi EdTech Solutions,\n\nName: ${name}\nEmail: ${email}\nService: ${serviceName}\nBudget: ${budgetName}\n\nProject Overview:\n${rawMessage}`
       );
       window.location.href = `mailto:${RECIPIENT_EMAIL}?subject=${subject}&body=${body}`;
     };

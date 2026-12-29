@@ -1,6 +1,8 @@
-# EdTech - Web Solutions Studio
+# EdTech Solutions - Web Solutions Studio
 
 A high-converting, modern web solutions studio landing page engineered for performance, conversion, and visual craft. Built with vanilla web standards, featuring an interactive mini-games engine, lead routing, and search engine optimization.
+
+[Official website](https://edtechsolutions.vercel.app/)
 
 ---
 
